@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Браслет | Украшения из камня</title>
+    <!-- Bootstrap 5 CSS (темная тема) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons (для иконок) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Подключаем свой CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky навбар с темной темой -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: #1a0f1f;">
+        <div class="container">
+            <!-- Логотип слева -->
+            <a class="navbar-brand fw-bold" href="#">✨Браслет</a>
+
+            <!-- Бургер-кнопка с анимацией (стандарт Bootstrap) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Меню и кнопка справа -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#catalog">Украшения</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+                </ul>
+                <!-- Кнопка призыва к действию (CTA) -->
+                <a href="#contact" class="btn btn-cta">Связаться</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero-секция с крупным заголовком и кнопкой -->
+    <section class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <!-- Заголовок на 1-2 строки -->
+                    <h1 class="display-3 fw-bold">Украшения с душой камня</h1>
+                    <!-- Короткий подзаголовок -->
+                    <p class="lead mb-4">Авторские изделия из натуральных минералов от мастера-литотерапевта</p>
+                    <!-- Кнопка touch-friendly (высота 48px) -->
+                    <a href="#catalog" class="btn btn-lg btn-hero px-5 py-3">Смотреть каталог</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "О мастере" (История Ольги) -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-5 text-center">
+                    <!-- Фото Ольги (замените на ваш файл) -->
+                    <img src="olga.jpg" alt="Ольга Бубнова" class="img-fluid rounded-4 shadow" style="max-width: 300px;">
+                </div>
+                <div class="col-md-7">
+                    <h2 class="section-title">Ольга Бубнова</h2>
+                    <p class="fs-5">Мастер-литотерапевт и создательница магазина «Браслет».</p>
+                    <p>Более 10 лет я изучаю свойства минералов и их влияние на самочувствие. Каждое украшение в моей коллекции рождается из тишины и внимания к камню. Я подбираю их интуитивно, чтобы браслет или серьги стали не просто аксессуаром, а личным талисманом, поддерживающим вас ежедневно.</p>
+                    <p>Моя задача — передать вам частицу силы Земли в красивой, удобной форме, которую вы будете носить с удовольствием.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция каталога с фото товаров (замените URL) -->
+    <section id="catalog" class="section-padding bg-purple-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Украшения из камня</h2>
+            <div class="row g-4">
+                <!-- Карточка товара 1: Серьги -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="earrings.jpg" class="card-img-top" alt="Серьги из кварца">
+                        <div class="card-body">
+                            <h5 class="card-title">Серьги «Срезы кварца»</h5>
+                            <p class="card-text">Нежность горного хрусталя в лаконичной оправе.</p>
+                            <a href="#" class="btn btn-sm btn-outline-purple">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Карточка товара 2: Браслеты -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="bracelets.jpg" class="card-img-top" alt="Браслет из яшмы">
+                        <div class="card-body">
+                            <h5 class="card-title">Браслеты «Яшма и мукаит»</h5>
+                            <p class="card-text">Яркие акценты и защита от усталости.</p>
+                            <a href="#" class="btn btn-sm btn-outline-purple">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Карточка товара 3: Бусы и колье -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="necklaces.jpg" class="card-img-top" alt="Колье с жемчугом">
+                        <div class="card-body">
+                            <h5 class="card-title">Колье «Жемчуг Аквамарин»</h5>
+                            <p class="card-text">Изысканность морских глубин.</p>
+                            <a href="#" class="btn btn-sm btn-outline-purple">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Карточка товара 4: Кольца -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="rings.jpg" class="card-img-top" alt="Кольца с камнями">
+                        <div class="card-body">
+                            <h5 class="card-title">Кольца на каждый день</h5>
+                            <p class="card-text">Минимализм и энергия камня.</p>
+                            <a href="#" class="btn btn-sm btn-outline-purple">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция преимуществ (адаптивная сетка) -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Почему выбирают нас</h2>
+            <div class="row g-4 benefits-grid">
+                <!-- 1 колонка на мобильных, 2 на планшете, 3 на десктопе (через CSS Grid) -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="benefit-card p-4">
+                        <i class="bi bi-gem fs-1"></i>
+                        <h4>Натуральные камни</h4>
+                        <p>Только сертифицированные минералы без синтетики и красителей.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="benefit-card p-4">
+                        <i class="bi bi-heart fs-1"></i>
+                        <h5>Ручная работа</h5>
+                        <p>Каждое изделие создается в единственном экземпляре.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="benefit-card p-4">
+                        <i class="bi bi-tree fs-1"></i>
+                        <h5>Литотерапия</h5>
+                        <p>Консультации по подбору камня под ваши задачи.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="benefit-card p-4">
+                        <i class="bi bi-box-seam fs-1"></i>
+                        <h5>Подарочная упаковка</h5>
+                        <p>Красивый мешочек и открытка с описанием камня.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="benefit-card p-4">
+                        <i class="bi bi-truck fs-1"></i>
+                        <h5>Быстрая доставка</h5>
+                        <p>Отправляем в день заказа по всей России.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="benefit-card p-4">
+                        <i class="bi bi-arrow-return-left fs-1"></i>
+                        <h5>Легкий возврат</h5>
+                        <p>Если украшение не подошло — вернем деньги.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контактная форма (адаптивная, с валидацией) -->
+    <section id="contact" class="section-padding bg-purple-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title text-center mb-4">Напишите Ольге</h2>
+                    <p class="text-center mb-5">Поможем выбрать камень или ответим на вопросы об украшении</p>
+                    
+                    <form id="contactForm" class="needs-validation" novalidate>
+                        <!-- Имя (полная ширина) -->
+                        <div class="mb-4">
+                            <label for="name" class="form-label">Ваше имя</label>
+                            <input type="text" class="form-control form-control-lg" id="name" placeholder="Анна" required>
+                            <div class="invalid-feedback">Пожалуйста, введите имя</div>
+                        </div>
+                        <!-- Email (полная ширина) -->
+                        <div class="mb-4">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control form-control-lg" id="email" placeholder="anna@example.com" required>
+                            <div class="invalid-feedback">Введите корректный email</div>
+                        </div>
+                        <!-- Телефон (необязательное поле) -->
+                        <div class="mb-4">
+                            <label for="phone" class="form-label">Телефон (для связи в мессенджерах)</label>
+                            <input type="tel" class="form-control form-control-lg" id="phone" placeholder="+7 999 123-45-67">
+                        </div>
+                        <!-- Сообщение -->
+                        <div class="mb-4">
+                            <label for="message" class="form-label">Ваш вопрос</label>
+                            <textarea class="form-control form-control-lg" id="message" rows="3" required></textarea>
+                            <div class="invalid-feedback">Напишите пару слов</div>
+                        </div>
+                        <!-- Кнопка отправки с min-height 44px -->
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-cta btn-lg py-3">Отправить сообщение</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="py-4 mt-5" style="background-color: #0f0a13;">
+        <div class="container text-center">
+            <p class="mb-0">© 2025 Интернет-магазин «Браслет». Украшения из натурального камня.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS для работы навбара -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Подключаем наш JS с валидацией -->
+    <script src="index.js"></script>
+</body>
+</html>
